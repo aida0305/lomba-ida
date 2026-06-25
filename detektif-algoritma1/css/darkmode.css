@@ -1,0 +1,76 @@
+/* ==========================================================================
+   🥈 DETEKTIF ALGORITMA - DARK MODE STYLES
+   ========================================================================== */
+
+body.dark-mode {
+  --bg-main: #0F172A;
+  --bg-card: #1E293B;
+  --text-main: #F8FAFC;
+  --text-muted: #94A3B8;
+  --border-light: #334155;
+  --border-blue: #1E3A8A;
+}
+
+body.dark-mode html, 
+body.dark-mode body, 
+body.dark-mode .main-wrapper {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+body.dark-mode .sidebar {
+  background-color: var(--bg-card);
+  border-color: #334155;
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .sidebar-header { border-color: #334155; }
+body.dark-mode .app-title { color: #E0E7FF; }
+body.dark-mode .nav-item { color: #94A3B8; }
+body.dark-mode .nav-item:hover { background-color: #334155; color: #F1F5F9; }
+body.dark-mode .nav-item.active { background-color: #1E3A8A; color: #60A5FA; border-color: #2563EB; }
+
+body.dark-mode .top-header {
+  background-color: rgba(30, 41, 59, 0.85);
+  border-color: #334155;
+}
+
+body.dark-mode .profile-info h2 { color: #F8FAFC; }
+body.dark-mode .avatar-badge { background-color: #334155; border-color: #475569; }
+
+body.dark-mode .stat-pill, 
+body.dark-mode .hearts-container {
+  background-color: #0F172A;
+  border-color: #334155;
+  color: #F8FAFC;
+}
+
+body.dark-mode .module-card {
+  background-color: var(--bg-card);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+body.dark-mode .module-card h4 { color: #F8FAFC; }
+body.dark-mode .module-card p { color: #94A3B8; }
+body.dark-mode .card-progress-pill { background-color: #334155; }
+
+body.dark-mode .module-card.materi .card-icon-box { background-color: #422006; }
+body.dark-mode .module-card.game .card-icon-box { background-color: #052E16; }
+body.dark-mode .module-card.latihan .card-icon-box { background-color: #3B0764; }
+
+body.dark-mode .modal-box {
+  background-color: #1E293B;
+  color: #F8FAFC;
+}
+body.dark-mode .input-group label { color: #E2E8F0; }
+body.dark-mode .input-field { background-color: #0F172A; border-color: #475569; color: #F8FAFC; }
+body.dark-mode .class-btn { background-color: #0F172A; border-color: #475569; color: #CBD5E1; }
+body.dark-mode .class-btn.selected { background-color: #1E3A8A; border-color: #3B82F6; color: #60A5FA; }
+
+body.dark-mode .level-node { background: #0F172A; border-color: #334155; color: #94A3B8; }
+body.dark-mode .level-node.unlocked { background: #1E3A8A; border-color: #3B82F6; color: #93C5FD; }
+body.dark-mode .level-node.completed { background: #064E3B; border-color: #10B981; color: #6EE7B7; }
+
+body.dark-mode .drag-item { background: #0F172A; border-color: #475569; color: #F8FAFC; }
+
+body.dark-mode .bg-blob-blue { background: #1E3A8A; opacity: 0.2; }
+body.dark-mode .bg-blob-orange { background: #7C2D12; opacity: 0.15; }

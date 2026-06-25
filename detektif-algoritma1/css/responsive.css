@@ -1,0 +1,91 @@
+/* ==========================================================================
+   🥈 DETEKTIF ALGORITMA - RESPONSIVE STYLES
+   ========================================================================== */
+
+/* TABLET & SMALL DESKTOP (Max Width 1024px) */
+@media screen and (max-width: 1024px) {
+  .sidebar { width: 220px; }
+  .sidebar-header { padding: 20px 14px; }
+  .logo-icon-box { width: 64px; height: 64px; font-size: 34px; }
+  .app-title { font-size: 17px; }
+  .nav-item { padding: 12px 14px; font-size: 14px; }
+  .top-header { padding: 0 24px; height: 70px; }
+  .content-scroll { padding: 24px; }
+  .hero-banner { padding: 28px; flex-direction: column; text-align: center; gap: 24px; }
+  .hero-banner p { margin: 0 auto; }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* MOBILE DEVICES (Max Width 768px) */
+@media screen and (max-width: 768px) {
+  #app-container { flex-direction: column; }
+  
+  /* Hide desktop sidebar on mobile */
+  .sidebar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 70px;
+    flex-direction: row;
+    border-right: none;
+    border-top: 1px solid var(--border-light);
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.08);
+    z-index: 50;
+  }
+  
+  .sidebar-header, .sidebar-footer, .nav-item span:not(.nav-icon) {
+    display: none !important;
+  }
+  
+  .nav-list {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 6px 12px;
+    overflow-x: auto;
+    width: 100%;
+  }
+  
+  .nav-item {
+    padding: 10px 14px;
+    border-radius: 14px;
+    justify-content: center;
+  }
+  .nav-item .nav-icon { font-size: 26px; margin: 0; }
+  
+  .top-header {
+    height: 64px;
+    padding: 0 16px;
+  }
+  
+  .profile-info h2 { font-size: 15px; }
+  .avatar-badge { width: 42px; height: 42px; font-size: 22px; }
+  
+  .stats-bar { gap: 10px; }
+  .stat-pill { padding: 6px 12px; font-size: 12px; }
+  .hearts-container { padding: 4px 10px; }
+  .heart-bar { width: 14px; height: 6px; }
+  
+  .content-scroll {
+    padding: 16px 16px 90px 16px; /* extra bottom pad for mobile nav bar */
+  }
+  
+  .hero-banner h3 { font-size: 28px; }
+  .hero-btn { font-size: 15px; padding: 12px 24px; width: 100%; justify-content: center; }
+  
+  .grid-3 { grid-template-columns: 1fr; gap: 16px; }
+  
+  .bottom-footer { display: none; } /* Use bottom nav list instead */
+  
+  .class-selector { grid-template-columns: 1fr; }
+  .modal-box { padding: 28px 20px; }
+}
+
+/* VERY SMALL PHONES (Max Width 480px) */
+@media screen and (max-width: 480px) {
+  .top-header { flex-direction: column; height: auto; padding: 10px 16px; gap: 8px; }
+  .profile-bar, .stats-bar { width: 100%; justify-content: space-between; }
+  .hero-banner { border-radius: 24px; padding: 20px; }
+}

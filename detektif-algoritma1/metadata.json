@@ -1,0 +1,6 @@
+{
+  "name": "Detektif Algoritma",
+  "description": "Media Pembelajaran Interaktif Keterampilan Koding dan Kecerdasan Artifisial (KKA) Fase A SD - Detektif Algoritma: Temukan Kesalahan, Susun Solusi!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
